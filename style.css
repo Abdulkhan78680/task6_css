@@ -1,0 +1,85 @@
+body{
+margin: 0;
+padding: 0;
+
+}
+.container{
+display: flex;
+height:100vh;
+width: 100vw;
+border: 1px solid red;
+box-sizing: border-box;
+
+}
+
+.right{
+    width: 50%;
+    
+}
+.left{
+    width: 50%;
+}
+
+.img{
+    width: 100%;
+    height: 100%;
+   background-color: grey;
+    
+}
+.input-group{
+    width: 100%;
+    height: 100%;
+    padding: 60px;
+    display: flex;
+    gap: 10px;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(220, 238, 245);
+
+
+}
+.input-group .input-box{
+    padding: 15px;
+    border-radius: 8px;
+    border:none;
+    
+}
+.btn{
+     padding: 15px;
+    border-radius: 8px;
+    background-color: rgb(102, 163, 248);
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    border:none;
+}
+.forget-password{
+    display: flex;
+flex-direction: column;
+}
+.forget{
+    align-self: flex-end;
+    margin: 5px 10px;
+    text-decoration: none;
+    color: black;
+}
+.input-group .ragister {
+    text-align: center;
+}
+.ragister a{
+    text-decoration: none;
+}
+
+.heading {
+    text-align: center;
+    line-height: 10px;
+}
+.heading h2{
+    font-size: 3rem;
+}
+.heading p{
+    font-size: 1.2rem;
+    color: gray;
+    font-weight: 400;
+}
